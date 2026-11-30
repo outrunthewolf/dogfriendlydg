@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "Places to Eat with Your Dog in Dumfries and Galloway: Dog-Friendly Dining Guide"
+title: "Dog Friendly Dining in Dumfries and Galloway: Pubs, Bars and Places to Eat with Your Dog"
 date: 2026-03-24
 categories: [guides, food-and-drink]
 tags: [dog friendly dining, dumfries and galloway, dog friendly restaurants, dog friendly pubs, places to eat with dogs, galloway food, scotland]
 excerpt: "From historic coaching inns to harbour-side bistros, Dumfries and Galloway has an outstanding range of places to eat and drink with your dog. Here is the complete guide."
-description: "8 reviewed dog-friendly venues across Dumfries and Galloway — pubs, inns and cafes where your dog is genuinely welcome inside. Gatehouse, Kirkcudbright, Portpatrick and more."
+description: "Dog friendly dining in Dumfries and Galloway: 8 reviewed pubs, bars, inns and cafes where your dog is genuinely welcome inside, from Dumfries to Gatehouse, Kirkcudbright and Portpatrick."
 author: "Dog Friendly DG"
 image: "/assets/images/dog-friendly-dining-dumfries-galloway.jpg"
 ---
