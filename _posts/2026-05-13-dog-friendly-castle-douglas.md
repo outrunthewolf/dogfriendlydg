@@ -61,9 +61,9 @@ Already mentioned as a walk, [Threave Castle & Garden](/listings/threave-castle-
 
 ---
 
-## Dog-Friendly Accommodation Near Castle Douglas
+## Dog Friendly Cottages and Accommodation Near Castle Douglas
 
-Castle Douglas has good self-catering accommodation in and around the town, all suited to travelling with dogs.
+Castle Douglas has good self-catering cottages and lodges in and around the town, all suited to travelling with dogs.
 
 **[Carlinwark Loch Lodges](/listings/carlinwark-loch-lodges-castle-douglas/)** — waterside lodges right on the loch, with the town centre a short walk away. Dogs of all sizes welcome (charge applies, maximum two dogs per lodge).
 
@@ -72,6 +72,8 @@ Castle Douglas has good self-catering accommodation in and around the town, all 
 **[Galloway Sailing Centre Lodges](/listings/galloway-sailing-centre-accommodation/)** — lochside accommodation on Loch Ken, around 10 miles north of Castle Douglas, with excellent walking and watersports on the doorstep.
 
 ---
+
+Browse more places to stay across the region in our [dog-friendly accommodation directory](/accommodation/).
 
 ## Practical Notes for Visiting Castle Douglas with Your Dog
 

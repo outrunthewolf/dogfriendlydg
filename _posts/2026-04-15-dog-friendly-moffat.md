@@ -26,7 +26,9 @@ Looking for the best pub in Moffat to take a dog? Start with the Black Bull: a t
 
 For more places to eat and drink across the region, see our [dog-friendly dining guide](/guides/food-and-drink/dog-friendly-dining-dumfries-galloway/) and our [pubs and cafes directory](/pubs-cafes/).
 
-## Dog-Friendly Hotels and Accommodation in Moffat
+## Dog Friendly Hotels and Pet-Friendly Stays in Moffat
+
+Looking for dog friendly hotels in Moffat? The town has several hotels and inns that take dogs, so you can base a pet-friendly stay here for the Moffat Hills and Grey Mare's Tail. Always confirm the dog policy, room availability and any supplement when you book.
 
 Moffat's reputation as a walking destination means accommodation options here are generally set up for dogs. The [Black Bull Hotel](/listings/black-bull-hotel-moffat/) also has rooms where dogs are welcome (check when booking). **Moffat House Hotel** offers dog-friendly rooms in a handsome Georgian setting with gardens. **The Star Hotel**, a narrow townhouse on the High Street, holds the Guinness World Record as the world's narrowest hotel — it's a curiosity worth knowing about, and well-behaved dogs are welcome.
 
