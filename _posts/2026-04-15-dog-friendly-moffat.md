@@ -16,7 +16,7 @@ For something accessible directly from the town, the **Moffat Hills** offer open
 
 The **Annandale Way** is a 55-mile long-distance route that begins in Moffat. The first few miles along the River Annan are gentle and well-suited to most dogs — an easy out-and-back if you want a taste of the route without committing to the whole thing.
 
-## Dog-Friendly Pubs, Bars and Dining in Moffat
+## Moffat Pubs: Dog-Friendly Bars, Traditional Pubs and Dining
 
 Looking for the best pub in Moffat to take a dog? Start with the Black Bull: a traditional, historic pub where dogs are welcome in the bar. For a family-friendly meal or a quieter drink, Moffat House Hotel has a bar open to non-residents and pleasant grounds. These are the places we know about.
 
