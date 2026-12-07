@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "Dog Friendly Dumfries: Walks, Pubs and Days Out in the D&G Capital"
+title: "Dog Friendly Dumfries: Pubs, Cafes, Walks and Days Out with Your Dog"
 date: 2026-04-22
 categories: [guides]
 tags: [dumfries, dog friendly dumfries, dog friendly pubs dumfries, river nith, globe inn, caerlaverock, dumfries and galloway, town guide]
 excerpt: "Dumfries is the gateway to Dumfries and Galloway — a working Scottish market town with riverside walks, deep Burns heritage, and one of the most famous dog-friendly pubs in Scotland. Here's how to make the most of a visit with your dog."
-description: "Your complete guide to visiting Dumfries with a dog — riverside walks along the Nith, The Globe Inn, Caerlaverock Castle, Mabie Forest, and practical tips for the D&G capital."
+description: "Dog friendly Dumfries: the Globe Inn, where to eat and drink with your dog, riverside walks along the Nith, Mabie Forest, Caerlaverock Castle and practical tips for visiting the D&G capital."
 author: "Dog Friendly DG"
 ---
 
@@ -29,7 +29,9 @@ Around five miles south of Dumfries on the road towards New Abbey, Mabie Forest 
 
 ---
 
-## Dog-Friendly Pubs in Dumfries
+## Dog-Friendly Pubs, Cafes and Places to Eat in Dumfries
+
+Looking for a dog friendly pub, bar or restaurant in Dumfries? The Globe Inn below is the place we know best. For cafes and more options across the region, browse our [pubs and cafes directory](/pubs-cafes/) and the [dog-friendly dining guide for Dumfries and Galloway](/guides/food-and-drink/dog-friendly-dining-dumfries-galloway/). Policies vary from venue to venue, so ask on arrival about dogs in dining areas.
 
 ### The Globe Inn
 
