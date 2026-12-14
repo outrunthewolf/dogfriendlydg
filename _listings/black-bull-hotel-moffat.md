@@ -41,7 +41,7 @@ Moffat's position at the head of Annandale makes it one of the best bases in Dum
 
 ## More Dog-Friendly Places in Moffat
 
-The Black Bull is one of several dog-friendly pubs, bars and hotels in town. Our [dog-friendly Moffat guide](/dog-friendly-moffat/) covers Moffat's pubs and bars, places to eat, hotels and the best walks, including Grey Mare's Tail.
+The Black Bull is one of several dog-friendly pubs, bars and hotels in town. Our [guide to dog-friendly Moffat pubs and bars](/dog-friendly-moffat/) covers the pubs and bars, places to eat, hotels and the best walks, including Grey Mare's Tail.
 
 ## Getting There
 
