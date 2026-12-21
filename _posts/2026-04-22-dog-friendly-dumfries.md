@@ -49,6 +49,10 @@ Dogs are welcome throughout the bar. The staff are relaxed and friendly, water i
 
 ---
 
+## Dog-Friendly Places to Stay Near Dumfries
+
+If you are looking for dog-friendly accommodation in or near Dumfries, [Craigdhu Country House](/listings/craigdhu-country-house-dumfries/) at Lochfoot, on the outskirts of the town, is a B&B that welcomes dogs in all rooms, with an enclosed garden and a drying room. Always confirm dog numbers and any charge when you book. For other hotels, cottages and holiday homes across the region, see our [dog-friendly accommodation page](/accommodation/).
+
 ## Day Trips Within Easy Reach of Dumfries
 
 Dumfries makes an excellent base for day trips across the eastern half of Dumfries and Galloway. Two of the region's most rewarding dog-friendly sites are within a short drive:
