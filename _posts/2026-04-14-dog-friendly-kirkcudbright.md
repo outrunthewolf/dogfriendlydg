@@ -13,6 +13,8 @@ Kirkcudbright (say it: *ker-KOO-bree*) rewards a visit far out of proportion to 
 
 It's also a genuinely good day out with a dog. The town sits at the heart of some exceptional walking country, the main pub has a well-deserved dog-welcoming reputation, and there's enough here to keep both ends of the lead happy for a full day or a relaxed weekend.
 
+**Looking for somewhere to stay?** Jump to [dog-friendly accommodation and cottages in Kirkcudbright](#dog-friendly-accommodation-in-and-around-kirkcudbright), including self-catering lodges and cottages nearby.
+
 ## Dog-Friendly Walks In and Around Kirkcudbright
 
 ### Harbour and Dee Estuary Walk

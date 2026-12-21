@@ -11,6 +11,8 @@ author: "Dog Friendly DG"
 
 Gatehouse of Fleet is one of the most satisfying small towns in southwest Scotland to visit with a dog. The Georgian high street is broad, handsome, and easy to walk; the countryside around it delivers beaches, a ruined castle, and forest hills within a few miles in every direction; and the concentration of dog-friendly pubs, cafes, and visitor attractions in and around the town is genuinely hard to match anywhere else in Dumfries and Galloway. It is the kind of place you arrive at for a morning and leave, several hours later, wondering why you do not come more often.
 
+**Looking for somewhere to stay?** Jump to [dog-friendly hotels, cottages and holiday homes in Gatehouse of Fleet](#dog-friendly-accommodation-in-gatehouse-of-fleet), covering hotels, a caravan park and self-catering cottages nearby.
+
 ---
 
 ## Dog-Friendly Pubs and Dining in Gatehouse of Fleet
